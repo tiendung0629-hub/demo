@@ -1,0 +1,14 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /identify
+
+spring:
+  datasource:
+    url: "jdbc:mysql://localhost:3306/identify_demo"
+    username: root
+    password: 2906!TienDung
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
